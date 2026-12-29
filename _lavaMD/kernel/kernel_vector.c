@@ -232,10 +232,10 @@ void  kernel_cpu(	par_str par,
 					//fA[i].y +=  qB[j]*fyij;
 					//fA[i].z +=  qB[j]*fzij;
 					xqB = _MM_LOAD_f32(&qB[j],gvl);
-					xfA_v   = _MM_MACC_f32(xfA_v,xqB,xvij,gvl);
-					xfA_x   = _MM_MACC_f32(xfA_x,xqB,xfxij,gvl);
-					xfA_y   = _MM_MACC_f32(xfA_y,xqB,xfyij,gvl);
-					xfA_z   = _MM_MACC_f32(xfA_z,xqB,xfzij,gvl);
+					xfA_v   = _MM_MACC_f32_TU(xfA_v,xqB,xvij,gvl);
+					xfA_x   = _MM_MACC_f32_TU(xfA_x,xqB,xfxij,gvl);
+					xfA_y   = _MM_MACC_f32_TU(xfA_y,xqB,xfyij,gvl);
+					xfA_z   = _MM_MACC_f32_TU(xfA_z,xqB,xfzij,gvl);
 				} // for j
 
 				gvl = _MMR_VSETVL_E32M1(NUMBER_PAR_PER_BOX);

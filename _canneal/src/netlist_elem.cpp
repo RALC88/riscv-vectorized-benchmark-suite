@@ -134,8 +134,8 @@ routing_cost_t netlist_elem::swap_cost_vector(_MMR_i32 xOld_loc ,_MMR_i32 xNew_l
         xYes_Swap_aux   = _MM_VFSGNJX_f32(xYes_Swap_aux,xYes_Swap_aux,gvl);
 
         // The last iteration should add few elements and the tail must be undisturbed.
-        xNo_Swap        = _MM_ADD_f32(xNo_Swap,xNo_Swap_aux,gvl);
-        xYes_Swap       = _MM_ADD_f32(xYes_Swap,xYes_Swap_aux,gvl);
+        xNo_Swap        = _MM_ADD_f32_TU(xNo_Swap,xNo_Swap,xNo_Swap_aux,gvl);
+        xYes_Swap       = _MM_ADD_f32_TU(xYes_Swap,xYes_Swap,xYes_Swap_aux,gvl);
     }
 
     gvl     = __riscv_vsetvl_e32m1(a_size);
