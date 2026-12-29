@@ -210,6 +210,7 @@
 
 #define _MM_ADD_f64     	 __riscv_vfadd_vv_f64m1
 #define _MM_ADD_f32     	 __riscv_vfadd_vv_f32m1
+#define _MM_ADD_f32_TU  	 __riscv_vfadd_vv_f32m1_tu
 
 #define _MM_ADD_VF_f64     	 __riscv_vfadd_vf_f64m1
 #define _MM_ADD_VF_f32     	 __riscv_vfadd_vf_f32m1
@@ -273,6 +274,7 @@
 
 #define _MM_MACC_f64  		 __riscv_vfmacc_vv_f64m1
 #define _MM_MACC_f32  		 __riscv_vfmacc_vv_f32m1
+#define _MM_MACC_f32_TU 	 __riscv_vfmacc_vv_f32m1_tu
 
 #define _MM_MACC_VF_f64      __riscv_vfmacc_vf_f64m1
 #define _MM_MACC_VF_f32  	 __riscv_vfmacc_vf_f32m1
